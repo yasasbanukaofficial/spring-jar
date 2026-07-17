@@ -1,0 +1,10 @@
+2026-07-16T20:48:35.780-07:00  INFO 5464 --- [spring-docker-demo] [main] c.e.s.SpringDockerDemoApplication        : Starting SpringDockerDemoApplication using Java 21.0.11 with PID 5464 (C:\Users\Bezerk\IdeaProjects\spring-docker-demo\target\classes started by Bezerk in C:\Users\Bezerk\IdeaProjects\spring-docker-demo)
+2026-07-16T20:48:35.784-07:00  INFO 5464 --- [spring-docker-demo] [main] c.e.s.SpringDockerDemoApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-07-16T20:48:36.807-07:00  INFO 5464 --- [spring-docker-demo] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-07-16T20:48:36.831-07:00  INFO 5464 --- [spring-docker-demo] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-16T20:48:36.832-07:00  INFO 5464 --- [spring-docker-demo] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-16T20:48:36.898-07:00  INFO 5464 --- [spring-docker-demo] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1049 ms
+2026-07-16T20:48:37.388-07:00  INFO 5464 --- [spring-docker-demo] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-07-16T20:48:37.397-07:00  INFO 5464 --- [spring-docker-demo] [main] c.e.s.SpringDockerDemoApplication        : Started SpringDockerDemoApplication in 2.234 seconds (process running for 3.254)
+2026-07-16T20:49:04.588-07:00  INFO 5464 --- [spring-docker-demo] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-16T20:49:04.607-07:00  INFO 5464 --- [spring-docker-demo] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
